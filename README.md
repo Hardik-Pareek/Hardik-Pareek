@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Hardik Pareek 👋</h1>
-<h3 align="center">MBA Finance · Data Science & AI — Amity University Rajasthan</h3>
+<h3 align="center">MBA Finance · Data Science & AI - Amity University Rajasthan</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/04-hardik-pareek/">
@@ -21,7 +21,7 @@
 
 ## About
 
-I work at the intersection of **finance and machine learning** — building tools that turn raw financial data and course material into decisions and answers.
+I work at the intersection of **finance and machine learning** - building tools that turn raw financial data and course material into decisions and answers.
 
 - 🎓 MBA in Finance & Data Science and AI, Amity University Rajasthan
 - 📊 Focus: financial analysis, credit-risk modelling, data analytics
@@ -33,7 +33,7 @@ I work at the intersection of **finance and machine learning** — building tool
 
 ## Featured Projects
 
-### 📚 Data-Mining AI Chatbot — a RAG study assistant
+### 📚 Data-Mining AI Chatbot - a RAG study assistant
 
 [**Live demo**](https://data-mining-chatbot.netlify.app) · [Source code](https://github.com/Hardik-Pareek/Data-Mining-Chatbot)
 
@@ -43,7 +43,7 @@ I work at the intersection of **finance and machine learning** — building tool
 
 A retrieval-augmented assistant that answers from your own PDF notes instead of guessing.
 
-- **BM25 retrieval** over a **78-page** course guide — top-3 passages per query, 220-word chunks with 40-word overlap
+- **BM25 retrieval** over a **78-page** course guide - top-3 passages per query, 220-word chunks with 40-word overlap
 - **7 study modes**: exam answers, topic explanations, numericals, comparisons, quizzes, quick revision, and web-grounded answers
 - **Free-tier safe by design**: multi-key rotation, a 500-entry LRU answer cache, per-session and global request budgets, and a graceful "notes-only" fallback when Gemini is unreachable
 - Ships with CI (Ruff + Pytest), a Netlify landing page and a Render deployment config
@@ -54,19 +54,19 @@ A retrieval-augmented assistant that answers from your own PDF notes instead of 
 
 [Source code](https://github.com/Hardik-Pareek/Bank-Loan-Prediction-Using-Machine-Learning)
 
-Four models on a **4,269-row, 13-feature** Kaggle loan dataset — from simple regression to logistic classification.
+Four models on a **4,269-row, 13-feature** Kaggle loan dataset - from simple regression to logistic classification.
 
 | Model | Result |
 |---|---|
 | Simple linear regression (income → loan amount) | **R² 0.852**, RMSE 3.45M |
-| Multiple regression (+ CIBIL score, loan term) | **R² 0.852** — no gain |
-| Multiple regression + dummy variables | **R² 0.852** — no gain |
+| Multiple regression (+ CIBIL score, loan term) | **R² 0.852** - no gain |
+| Multiple regression + dummy variables | **R² 0.852** - no gain |
 | Logistic regression (approval status) | **79.9% accuracy** |
 
 **What the numbers actually say:**
 
 - Annual income alone explains ~85% of loan-amount variance; CIBIL score and loan term add almost nothing.
-- The classifier reaches **91% recall on approvals** but only **61% on rejections** — it is biased toward saying yes, which is the wrong error to make in credit risk.
+- The classifier reaches **91% recall on approvals** but only **61% on rejections** - it is biased toward saying yes, which is the wrong error to make in credit risk.
 - With ~63% of test cases being approvals, accuracy alone is misleading; per-class precision and recall matter more.
 
 `Python` · `pandas` · `scikit-learn` · `Matplotlib` · `Jupyter`
@@ -98,7 +98,7 @@ Four models on a **4,269-row, 13-feature** Kaggle loan dataset — from simple r
 
 ## Education
 
-**MBA — Finance & Data Science and AI**
+**MBA - Finance & Data Science and AI**
 Amity University Rajasthan
 
 ---
