@@ -83,8 +83,11 @@ Four models on a **4,269-row, 13-feature** Kaggle loan dataset — from simple r
 ## GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Hardik-Pareek&show_icons=true&hide_title=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hardik-Pareek&layout=compact&hide_title=true" alt="Top languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hardik-Pareek" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hardik-Pareek" alt="Most used language" />
+</p>
+<p align="center">
+  <img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hardik-Pareek" alt="Profile summary" />
 </p>
 
 ---
