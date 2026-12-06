@@ -37,6 +37,10 @@ I work at the intersection of **finance and machine learning** — building tool
 
 [**Live demo**](https://data-mining-chatbot.netlify.app) · [Source code](https://github.com/Hardik-Pareek/Data-Mining-Chatbot)
 
+<a href="https://data-mining-chatbot.netlify.app">
+  <img src="assets/chatbot-demo.jpg" alt="Data-Mining AI Chatbot answering a question about classification vs clustering, with a study-mode selector" width="100%" />
+</a>
+
 A retrieval-augmented assistant that answers from your own PDF notes instead of guessing.
 
 - **BM25 retrieval** over a **78-page** course guide — top-3 passages per query, 220-word chunks with 40-word overlap
